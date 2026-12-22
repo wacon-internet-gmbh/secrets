@@ -9,10 +9,11 @@ $EM_CONF[$_EXTKEY] = [
     'author_company' => 'WACON Internet GmbH',
     'state' => 'stable',
     'clearCacheOnLoad' => 0,
-    'version' => '3.0.1',
+    'version' => '4.0.0',
     'constraints' => [
         'depends' => [
             'typo3' => '13.4.0-14.3.99',
+            'php' => '8.2.0-8.5.99',
         ],
         'conflicts' => [],
         'suggests' => [],
