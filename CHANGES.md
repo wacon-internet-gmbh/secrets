@@ -1,6 +1,7 @@
 ## Version 4.0.0
 BREAKING: an individual secret key (plugin.tx_secrets.settings.secretkey, min. 16 characters) is required. Run the database analyzer after the update.
 
+- [TASK] Remove empty ext_tables.php (deprecated in TYPO3 v14.3)
 - [BUGFIX] E2E.js: look up form fields on use, so the browser encryption also works when other scripts of the website re-create page elements ("Please enter the text" although a text was entered)
 - [FEATURE] Optional end-to-end encryption in the browser (Web Crypto API): key only in the URL fragment, the server never sees text, key or passphrase; setting encryptionMode = selectable (default) / client / server
 - [TASK] Field "secret" is now MEDIUMTEXT (database analyzer)
