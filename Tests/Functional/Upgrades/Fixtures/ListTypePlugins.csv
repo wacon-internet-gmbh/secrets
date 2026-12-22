@@ -1,0 +1,5 @@
+"tt_content",,,,
+,"uid","pid","CType","list_type"
+,1,1,"list","secrets_create"
+,2,1,"list","secrets_show"
+,3,1,"list","other_plugin"

@@ -16,6 +16,8 @@ $EM_CONF[$_EXTKEY] = [
             'php' => '8.2.0-8.5.99',
         ],
         'conflicts' => [],
-        'suggests' => [],
+        'suggests' => [
+            'scheduler' => '13.4.0-14.3.99',
+        ],
     ],
 ];
