@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<xliff version="1.0">
+	<file source-language="en" target-language="de" datatype="plaintext" original="EXT:secrets/Resources/Private/Language/locallang_db.xlf" date="2024-01-24T08:58:44Z" product-name="secrets">
+		<header/>
+		<body>
+			<trans-unit id="tx_secrets_domain_model_secrets" resname="tx_secrets_domain_model_secrets">
+				<source>Secrets</source>
+				<target>Secrets</target>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.secret" resname="tx_secrets_domain_model_secrets.secret">
+				<source>Secret</source>
+				<target>Secret</target>
+			</trans-unit>
+			<trans-unit id="tx_secrets_create.name" resname="tx_secrets_create.name">
+				<source>Create Secret</source>
+				<target>Secret erstellen</target>
+			</trans-unit>
+			<trans-unit id="tx_secrets_create.description" resname="tx_secrets_create.description">
+				<source>Form to encrypt a text and generate a one-time link.</source>
+				<target>Formular zum Verschlüsseln eines Textes und Erzeugen eines Einmal-Links.</target>
+			</trans-unit>
+			<trans-unit id="tx_secrets_show.name" resname="tx_secrets_show.name">
+				<source>Show Secret</source>
+				<target>Secret anzeigen</target>
+			</trans-unit>
+			<trans-unit id="tx_secrets_show.description" resname="tx_secrets_show.description">
+				<source>Target page of the one-time link: shows the decrypted text once and deletes it afterwards.</source>
+				<target>Zielseite des Einmal-Links: zeigt den entschlüsselten Text einmal an und löscht ihn danach.</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

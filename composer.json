@@ -10,10 +10,14 @@
     ],
     "license": "GPL-2.0-or-later",
     "require": {
-        "typo3/cms-core": "^13.4 || ^14.0"
+        "php": "^8.2",
+        "typo3/cms-core": "^13.4 || ^14.0",
+        "typo3/cms-extbase": "^13.4 || ^14.0",
+        "typo3/cms-fluid": "^13.4 || ^14.0",
+        "typo3/cms-frontend": "^13.4 || ^14.0"
     },
     "require-dev": {
-        "typo3/testing-framework": "^6.9.0"
+        "typo3/testing-framework": "^8.2 || ^9.0"
     },
     "autoload": {
         "psr-4": {
@@ -30,17 +34,23 @@
     },
     "config": {
         "vendor-dir": ".Build/vendor",
-        "bin-dir": ".Build/bin"
+        "bin-dir": ".Build/bin",
+        "allow-plugins": {
+            "typo3/class-alias-loader": true,
+            "typo3/cms-composer-installers": true
+        }
     },
     "scripts": {
-        "post-autoload-dump": [
-            "TYPO3\\TestingFramework\\Composer\\ExtensionTestEnvironment::prepare"
-        ]
+        "test:unit": "phpunit -c Build/phpunit/UnitTests.xml",
+        "test:functional": "phpunit -c Build/phpunit/FunctionalTests.xml"
     },
     "extra": {
         "typo3/cms": {
             "web-dir": ".Build/public",
             "extension-key": "secrets"
         }
+    },
+    "suggest": {
+        "typo3/cms-scheduler": "Removes expired, never opened secrets via the table garbage collection task"
     }
 }

@@ -10,16 +10,16 @@
 				<source>Secret</source>
 			</trans-unit>
 			<trans-unit id="tx_secrets_create.name" resname="tx_secrets_create.name">
-				<source>Create Secret </source>
+				<source>Create Secret</source>
 			</trans-unit>
 			<trans-unit id="tx_secrets_create.description" resname="tx_secrets_create.description">
-				<source></source>
+				<source>Form to encrypt a text and generate a one-time link.</source>
 			</trans-unit>
 			<trans-unit id="tx_secrets_show.name" resname="tx_secrets_show.name">
 				<source>Show Secret</source>
 			</trans-unit>
 			<trans-unit id="tx_secrets_show.description" resname="tx_secrets_show.description">
-				<source></source>
+				<source>Target page of the one-time link: shows the decrypted text once and deletes it afterwards.</source>
 			</trans-unit>
 		</body>
 	</file>

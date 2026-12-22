@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 namespace WACON\Secrets\Domain\Model;
 
-
 /**
  * This file is part of the "Secrets" Extension for TYPO3 CMS.
  *
@@ -19,31 +18,33 @@ namespace WACON\Secrets\Domain\Model;
  */
 class Secrets extends \TYPO3\CMS\Extbase\DomainObject\AbstractEntity
 {
+    /**
+     * Encrypted secret (plaintext only while the form data is being processed)
+     */
+    protected string $secret = '';
 
     /**
-     * secret
-     *
-     * @var string
+     * Expiry as unix timestamp (0 = no explicit expiry). Mapped to the "endtime" enable field,
+     * so expired secrets are no longer found in the frontend.
      */
-    protected $secret = null;
+    protected int $endtime = 0;
 
-    /**
-     * Returns the secret
-     *
-     * @return string
-     */
-    public function getSecret()
+    public function getEndtime(): int
+    {
+        return $this->endtime;
+    }
+
+    public function setEndtime(int $endtime): void
+    {
+        $this->endtime = $endtime;
+    }
+
+    public function getSecret(): string
     {
         return $this->secret;
     }
 
-    /**
-     * Sets the secret
-     *
-     * @param string $secret
-     * @return void
-     */
-    public function setSecret(string $secret)
+    public function setSecret(string $secret): void
     {
         $this->secret = $secret;
     }

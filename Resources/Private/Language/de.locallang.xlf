@@ -36,16 +36,140 @@
                 <target>Der Link ist nun ungültig!</target>
 			</trans-unit>
 			<trans-unit id="tx_secrets_domain_model_secrets.failed" resname="tx_secrets_domain_model_secrets.failed">
-				<source>Unfortunately the link was invalid!</source>
-                <target>Der Link war leider ungültig!</target>
+				<source>Unfortunately the link is invalid, has expired or has already been used.</source>
+                <target>Der Link ist leider ungültig, abgelaufen oder wurde bereits verwendet.</target>
 			</trans-unit>
             <trans-unit id="tx_secrets_domain_model_secrets.new" resname="tx_secrets_domain_model_secrets.new">
 				<source>You can encrypt a new text here!</source>
-                <target>Sie können hier eine neuen Text verschlüsseln!</target>
+                <target>Sie können hier einen neuen Text verschlüsseln!</target>
 			</trans-unit>
 			  <trans-unit id="tx_secrets_domain_model_secrets.decrypt" resname="tx_secrets_domain_model_secrets.decrypt">
 				<source>decrypted text:</source>
                 <target>Entschlüsselter Text:</target>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.config_error" resname="tx_secrets_domain_model_secrets.config_error">
+				<source>This plugin is not configured yet: please set an individual secret key (plugin.tx_secrets.settings.secretkey, at least 16 characters).</source>
+				<target>Dieses Plugin ist noch nicht konfiguriert: Bitte hinterlegen Sie einen individuellen Secret Key (plugin.tx_secrets.settings.secretkey, mindestens 16 Zeichen).</target>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.error.empty" resname="tx_secrets_domain_model_secrets.error.empty">
+				<source>Please enter the text to be encrypted.</source>
+				<target>Bitte geben Sie den zu verschlüsselnden Text ein.</target>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.error.too_long" resname="tx_secrets_domain_model_secrets.error.too_long">
+				<source>The text is too long (maximum %1$d characters).</source>
+				<target>Der Text ist zu lang (maximal %1$d Zeichen).</target>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.copied" resname="tx_secrets_domain_model_secrets.copied">
+				<source>Copied!</source>
+				<target>Kopiert!</target>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.expiry.label" resname="tx_secrets_domain_model_secrets.expiry.label">
+				<source>Link valid for</source>
+				<target>Link gültig für</target>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.expiry.hour" resname="tx_secrets_domain_model_secrets.expiry.hour">
+				<source>%1$d hour</source>
+				<target>%1$d Stunde</target>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.expiry.hours" resname="tx_secrets_domain_model_secrets.expiry.hours">
+				<source>%1$d hours</source>
+				<target>%1$d Stunden</target>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.expiry.day" resname="tx_secrets_domain_model_secrets.expiry.day">
+				<source>%1$d day</source>
+				<target>%1$d Tag</target>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.expiry.days" resname="tx_secrets_domain_model_secrets.expiry.days">
+				<source>%1$d days</source>
+				<target>%1$d Tage</target>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.passphrase.label" resname="tx_secrets_domain_model_secrets.passphrase.label">
+				<source>Passphrase (optional)</source>
+				<target>Passphrase (optional)</target>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.passphrase.help" resname="tx_secrets_domain_model_secrets.passphrase.help">
+				<source>If you set a passphrase, the recipient has to enter it to decrypt the text. The passphrase is not stored on the server – share it via a different channel (e.g. by phone).</source>
+				<target>Wenn Sie eine Passphrase vergeben, muss der Empfänger sie zum Entschlüsseln eingeben. Die Passphrase wird nicht auf dem Server gespeichert – teilen Sie sie über einen anderen Kanal mit (z. B. telefonisch).</target>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.expires_info" resname="tx_secrets_domain_model_secrets.expires_info">
+				<source>The link is valid until %1$s.</source>
+				<target>Der Link ist gültig bis %1$s.</target>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.protected_info" resname="tx_secrets_domain_model_secrets.protected_info">
+				<source>The text is protected with a passphrase. Share the passphrase with the recipient via a different channel than the link.</source>
+				<target>Der Text ist mit einer Passphrase geschützt. Teilen Sie die Passphrase dem Empfänger über einen anderen Kanal als den Link mit.</target>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.passphrase.enter" resname="tx_secrets_domain_model_secrets.passphrase.enter">
+				<source>The text is protected with a passphrase. Please enter the passphrase you received from the sender.</source>
+				<target>Der Text ist mit einer Passphrase geschützt. Bitte geben Sie die Passphrase ein, die Sie vom Absender erhalten haben.</target>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.passphrase.input" resname="tx_secrets_domain_model_secrets.passphrase.input">
+				<source>Passphrase</source>
+				<target>Passphrase</target>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.passphrase.wrong" resname="tx_secrets_domain_model_secrets.passphrase.wrong">
+				<source>The passphrase is wrong.</source>
+				<target>Die Passphrase ist falsch.</target>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.passphrase.attempts_left" resname="tx_secrets_domain_model_secrets.passphrase.attempts_left">
+				<source>Remaining attempts: %1$d</source>
+				<target>Verbleibende Versuche: %1$d</target>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.locked" resname="tx_secrets_domain_model_secrets.locked">
+				<source>Too many wrong passphrase attempts. The text has been deleted for security reasons.</source>
+				<target>Zu viele falsche Passphrase-Eingaben. Der Text wurde aus Sicherheitsgründen gelöscht.</target>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.mode.label" resname="tx_secrets_domain_model_secrets.mode.label">
+				<source>Encryption</source>
+				<target>Verschlüsselung</target>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.mode.client" resname="tx_secrets_domain_model_secrets.mode.client">
+				<source>In the browser (end-to-end, recommended): the server never sees the text</source>
+				<target>Im Browser (Ende-zu-Ende, empfohlen): Der Server sieht den Text nie</target>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.mode.server" resname="tx_secrets_domain_model_secrets.mode.server">
+				<source>On the server: also works without JavaScript</source>
+				<target>Auf dem Server: funktioniert auch ohne JavaScript</target>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.e2e.unsupported" resname="tx_secrets_domain_model_secrets.e2e.unsupported">
+				<source>Encryption in the browser is not possible here: JavaScript and a secure connection (HTTPS) are required.</source>
+				<target>Die Verschlüsselung im Browser ist hier nicht möglich: Dafür werden JavaScript und eine sichere Verbindung (HTTPS) benötigt.</target>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.e2e.noscript" resname="tx_secrets_domain_model_secrets.e2e.noscript">
+				<source>Please enable JavaScript: the text is encrypted and decrypted in your browser.</source>
+				<target>Bitte aktivieren Sie JavaScript: Der Text wird in Ihrem Browser ver- und entschlüsselt.</target>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.e2e.encrypt_error" resname="tx_secrets_domain_model_secrets.e2e.encrypt_error">
+				<source>The text could not be encrypted.</source>
+				<target>Der Text konnte nicht verschlüsselt werden.</target>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.e2e.decrypt_error" resname="tx_secrets_domain_model_secrets.e2e.decrypt_error">
+				<source>The text could not be decrypted. The link was probably incomplete.</source>
+				<target>Der Text konnte nicht entschlüsselt werden. Vermutlich war der Link unvollständig.</target>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.e2e.key_missing" resname="tx_secrets_domain_model_secrets.e2e.key_missing">
+				<source>The link is incomplete: the key after the # sign is missing. Please open the complete link – the text is not shown and stays available.</source>
+				<target>Der Link ist unvollständig: Der Schlüssel nach dem #-Zeichen fehlt. Bitte öffnen Sie den vollständigen Link – der Text wird nicht angezeigt und bleibt erhalten.</target>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.e2e.key_lost" resname="tx_secrets_domain_model_secrets.e2e.key_lost">
+				<source>The key of the link is no longer available (page reloaded?). Please create the secret again.</source>
+				<target>Der Schlüssel des Links ist nicht mehr verfügbar (Seite neu geladen?). Bitte erstellen Sie das Secret erneut.</target>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.e2e.link_info" resname="tx_secrets_domain_model_secrets.e2e.link_info">
+				<source>End-to-end encrypted: the key is only contained in the part of the link after the # sign and is never sent to the server. Always share the complete link.</source>
+				<target>Ende-zu-Ende-verschlüsselt: Der Schlüssel steht nur im Teil des Links nach dem #-Zeichen und wird nie an den Server übertragen. Teilen Sie immer den vollständigen Link.</target>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.e2e.passphrase_enter" resname="tx_secrets_domain_model_secrets.e2e.passphrase_enter">
+				<source>The text is protected with a passphrase. Please enter the passphrase you received from the sender. It is checked in your browser only.</source>
+				<target>Der Text ist mit einer Passphrase geschützt. Bitte geben Sie die Passphrase ein, die Sie vom Absender erhalten haben. Sie wird nur in Ihrem Browser geprüft.</target>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.e2e.one_time" resname="tx_secrets_domain_model_secrets.e2e.one_time">
+				<source>The text has already been deleted on the server. Copy it now – it is gone once you leave or reload this page.</source>
+				<target>Der Text wurde auf dem Server bereits gelöscht. Kopieren Sie ihn jetzt – nach dem Verlassen oder Neuladen der Seite ist er weg.</target>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.error.client_payload" resname="tx_secrets_domain_model_secrets.error.client_payload">
+				<source>The text has to be encrypted in the browser, but this did not work (JavaScript disabled?). Please enable JavaScript or choose encryption on the server.</source>
+				<target>Der Text muss im Browser verschlüsselt werden, das hat aber nicht funktioniert (JavaScript deaktiviert?). Bitte aktivieren Sie JavaScript oder wählen Sie die Verschlüsselung auf dem Server.</target>
 			</trans-unit>
 		</body>
 	</file>

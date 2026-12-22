@@ -28,13 +28,106 @@
 				<source>The link is now invalid!</source>
 			</trans-unit>
 			<trans-unit id="tx_secrets_domain_model_secrets.failed" resname="tx_secrets_domain_model_secrets.failed">
-				<source>Unfortunately the link was invalid!</source>
+				<source>Unfortunately the link is invalid, has expired or has already been used.</source>
 			</trans-unit>
 			<trans-unit id="tx_secrets_domain_model_secrets.new" resname="tx_secrets_domain_model_secrets.new">
 				<source>You can encrypt a new text here!</source>
 			</trans-unit>
 			<trans-unit id="tx_secrets_domain_model_secrets.decrypt" resname="tx_secrets_domain_model_secrets.decrypt">
 				<source>Decrypted text:</source>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.config_error" resname="tx_secrets_domain_model_secrets.config_error">
+				<source>This plugin is not configured yet: please set an individual secret key (plugin.tx_secrets.settings.secretkey, at least 16 characters).</source>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.error.empty" resname="tx_secrets_domain_model_secrets.error.empty">
+				<source>Please enter the text to be encrypted.</source>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.error.too_long" resname="tx_secrets_domain_model_secrets.error.too_long">
+				<source>The text is too long (maximum %1$d characters).</source>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.copied" resname="tx_secrets_domain_model_secrets.copied">
+				<source>Copied!</source>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.expiry.label" resname="tx_secrets_domain_model_secrets.expiry.label">
+				<source>Link valid for</source>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.expiry.hour" resname="tx_secrets_domain_model_secrets.expiry.hour">
+				<source>%1$d hour</source>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.expiry.hours" resname="tx_secrets_domain_model_secrets.expiry.hours">
+				<source>%1$d hours</source>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.expiry.day" resname="tx_secrets_domain_model_secrets.expiry.day">
+				<source>%1$d day</source>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.expiry.days" resname="tx_secrets_domain_model_secrets.expiry.days">
+				<source>%1$d days</source>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.passphrase.label" resname="tx_secrets_domain_model_secrets.passphrase.label">
+				<source>Passphrase (optional)</source>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.passphrase.help" resname="tx_secrets_domain_model_secrets.passphrase.help">
+				<source>If you set a passphrase, the recipient has to enter it to decrypt the text. The passphrase is not stored on the server – share it via a different channel (e.g. by phone).</source>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.expires_info" resname="tx_secrets_domain_model_secrets.expires_info">
+				<source>The link is valid until %1$s.</source>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.protected_info" resname="tx_secrets_domain_model_secrets.protected_info">
+				<source>The text is protected with a passphrase. Share the passphrase with the recipient via a different channel than the link.</source>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.passphrase.enter" resname="tx_secrets_domain_model_secrets.passphrase.enter">
+				<source>The text is protected with a passphrase. Please enter the passphrase you received from the sender.</source>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.passphrase.input" resname="tx_secrets_domain_model_secrets.passphrase.input">
+				<source>Passphrase</source>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.passphrase.wrong" resname="tx_secrets_domain_model_secrets.passphrase.wrong">
+				<source>The passphrase is wrong.</source>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.passphrase.attempts_left" resname="tx_secrets_domain_model_secrets.passphrase.attempts_left">
+				<source>Remaining attempts: %1$d</source>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.locked" resname="tx_secrets_domain_model_secrets.locked">
+				<source>Too many wrong passphrase attempts. The text has been deleted for security reasons.</source>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.mode.label" resname="tx_secrets_domain_model_secrets.mode.label">
+				<source>Encryption</source>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.mode.client" resname="tx_secrets_domain_model_secrets.mode.client">
+				<source>In the browser (end-to-end, recommended): the server never sees the text</source>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.mode.server" resname="tx_secrets_domain_model_secrets.mode.server">
+				<source>On the server: also works without JavaScript</source>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.e2e.unsupported" resname="tx_secrets_domain_model_secrets.e2e.unsupported">
+				<source>Encryption in the browser is not possible here: JavaScript and a secure connection (HTTPS) are required.</source>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.e2e.noscript" resname="tx_secrets_domain_model_secrets.e2e.noscript">
+				<source>Please enable JavaScript: the text is encrypted and decrypted in your browser.</source>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.e2e.encrypt_error" resname="tx_secrets_domain_model_secrets.e2e.encrypt_error">
+				<source>The text could not be encrypted.</source>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.e2e.decrypt_error" resname="tx_secrets_domain_model_secrets.e2e.decrypt_error">
+				<source>The text could not be decrypted. The link was probably incomplete.</source>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.e2e.key_missing" resname="tx_secrets_domain_model_secrets.e2e.key_missing">
+				<source>The link is incomplete: the key after the # sign is missing. Please open the complete link – the text is not shown and stays available.</source>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.e2e.key_lost" resname="tx_secrets_domain_model_secrets.e2e.key_lost">
+				<source>The key of the link is no longer available (page reloaded?). Please create the secret again.</source>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.e2e.link_info" resname="tx_secrets_domain_model_secrets.e2e.link_info">
+				<source>End-to-end encrypted: the key is only contained in the part of the link after the # sign and is never sent to the server. Always share the complete link.</source>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.e2e.passphrase_enter" resname="tx_secrets_domain_model_secrets.e2e.passphrase_enter">
+				<source>The text is protected with a passphrase. Please enter the passphrase you received from the sender. It is checked in your browser only.</source>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.e2e.one_time" resname="tx_secrets_domain_model_secrets.e2e.one_time">
+				<source>The text has already been deleted on the server. Copy it now – it is gone once you leave or reload this page.</source>
+			</trans-unit>
+			<trans-unit id="tx_secrets_domain_model_secrets.error.client_payload" resname="tx_secrets_domain_model_secrets.error.client_payload">
+				<source>The text has to be encrypted in the browser, but this did not work (JavaScript disabled?). Please enable JavaScript or choose encryption on the server.</source>
 			</trans-unit>
 		</body>
 	</file>

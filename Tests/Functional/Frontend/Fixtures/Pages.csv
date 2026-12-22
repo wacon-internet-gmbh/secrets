@@ -1,0 +1,8 @@
+"pages",,,,,
+,"uid","pid","title","slug","is_siteroot"
+,1,0,"Create","/",1
+,2,1,"Show","/show",0
+"tt_content",,,,,
+,"uid","pid","CType","colPos","sorting"
+,1,1,"secrets_create",0,1
+,2,2,"secrets_show",0,1

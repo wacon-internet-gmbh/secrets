@@ -8,12 +8,26 @@ plugin.tx_secrets {
         layoutRootPath = EXT:secrets/Resources/Private/Layouts/
     }
     settings {
-        # cat=plugin.tx_secrets//a; type=string; label=Secret key
-        secretkey = QGWVZYJJCrnm2JM4bNhX
+        # cat=plugin.tx_secrets//a; type=string; label=Secret key (required, individual random value, at least 16 characters)
+        secretkey =
         # cat=plugin.tx_secrets//a; type=string; label=PID Show Secret
         showPid = 1
         # cat=plugin.tx_secrets//a; type=string; label=PID Create Secret
         createPid = 1
+        # cat=plugin.tx_secrets//b; type=boolean; label=Expiry: Let the creator choose how long the link is valid
+        enableExpiry = 1
+        # cat=plugin.tx_secrets//b; type=string; label=Expiry options in hours (comma separated, max. 336 = 14 days)
+        expiryOptions = 1,24,168
+        # cat=plugin.tx_secrets//b; type=int+; label=Preselected expiry in hours (must be one of the options)
+        expiryDefault = 24
+        # cat=plugin.tx_secrets//c; type=boolean; label=Passphrase: Allow an additional passphrase (never stored on the server)
+        enablePassphrase = 1
+        # cat=plugin.tx_secrets//c; type=int+; label=Failed passphrase attempts before the secret is deleted (0 = unlimited)
+        passphraseAttempts = 5
+        # cat=plugin.tx_secrets//d; type=options[selectable,client,server]; label=Encryption: selectable = creator chooses, client = only in the browser (end-to-end, needs JavaScript), server = only on the server
+        encryptionMode = selectable
+        # cat=plugin.tx_secrets//d; type=options[client,server]; label=Preselected encryption if selectable
+        encryptionModeDefault = client
 
     }
     persistence {

@@ -4,55 +4,34 @@ declare(strict_types=1);
 
 namespace WACON\Secrets\Tests\Unit\Domain\Model;
 
-use PHPUnit\Framework\MockObject\MockObject;
-use TYPO3\TestingFramework\Core\AccessibleObjectInterface;
+use PHPUnit\Framework\Attributes\Test;
 use TYPO3\TestingFramework\Core\Unit\UnitTestCase;
+use WACON\Secrets\Domain\Model\Secrets;
 
-/**
- * Test case
- *
- * @author Kerstin Schmitt <info@wacon.de>
- */
-class SecretsTest extends UnitTestCase
+final class SecretsTest extends UnitTestCase
 {
-    /**
-     * @var \WACON\Secrets\Domain\Model\Secrets|MockObject|AccessibleObjectInterface
-     */
-    protected $subject;
-
-    protected function setUp(): void
+    #[Test]
+    public function getSecretReturnsEmptyStringInitially(): void
     {
-        parent::setUp();
-
-        $this->subject = $this->getAccessibleMock(
-            \WACON\Secrets\Domain\Model\Secrets::class,
-            ['dummy']
-        );
+        self::assertSame('', (new Secrets())->getSecret());
     }
 
-    protected function tearDown(): void
+    #[Test]
+    public function setSecretSetsSecret(): void
     {
-        parent::tearDown();
+        $subject = new Secrets();
+        $subject->setSecret('v2:abc');
+
+        self::assertSame('v2:abc', $subject->getSecret());
     }
 
-    /**
-     * @test
-     */
-    public function getSecretReturnsInitialValueForString(): void
+    #[Test]
+    public function endtimeIsZeroInitiallyAndCanBeSet(): void
     {
-        self::assertSame(
-            '',
-            $this->subject->getSecret()
-        );
-    }
+        $subject = new Secrets();
+        self::assertSame(0, $subject->getEndtime());
 
-    /**
-     * @test
-     */
-    public function setSecretForStringSetsSecret(): void
-    {
-        $this->subject->setSecret('Conceived at T3CON10');
-
-        self::assertEquals('Conceived at T3CON10', $this->subject->_get('secret'));
+        $subject->setEndtime(1800000000);
+        self::assertSame(1800000000, $subject->getEndtime());
     }
 }

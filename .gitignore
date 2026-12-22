@@ -1,0 +1,4 @@
+.Build/
+composer.lock
+.phpunit.cache/
+.DS_Store
