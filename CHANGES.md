@@ -1,10 +1,12 @@
-## Version 4.0.0
-BREAKING: an individual secret key (plugin.tx_secrets.settings.secretkey, min. 16 characters) is required. Run the database analyzer after the update.
-
+## Version 4.0.1
 - [BUGFIX] Upgrade wizard (list_type -> CType) also works in TYPO3 v13 (separate wizard class for the EXT:install API, Configuration/Services.php registers the one matching the TYPO3 version)
 - [TASK] Table garbage collection task: TCA based configuration for TYPO3 v14 (TYPO3_CONF_VARS only for v13, deprecated in v14)
 - [TASK] Remove leftovers: Extension Builder files, outdated documentation configuration, CSH language file, unused partial and icons, composer "replace" of typo3-ter/secrets
 - [TASK] Remove empty ext_tables.php (deprecated in TYPO3 v14.3)
+
+## Version 4.0.0
+BREAKING: an individual secret key (plugin.tx_secrets.settings.secretkey, min. 16 characters) is required. Run the database analyzer after the update.
+
 - [BUGFIX] E2E.js: look up form fields on use, so the browser encryption also works when other scripts of the website re-create page elements ("Please enter the text" although a text was entered)
 - [FEATURE] Optional end-to-end encryption in the browser (Web Crypto API): key only in the URL fragment, the server never sees text, key or passphrase; setting encryptionMode = selectable (default) / client / server
 - [TASK] Field "secret" is now MEDIUMTEXT (database analyzer)
